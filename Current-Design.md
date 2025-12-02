@@ -8,6 +8,8 @@ After being notified of how overkill our initial design was and how important it
 
 # Proposed Components
 
+All hardware was provided courtesy of the CSCE Workshop.
+
 ## STM32-L432KC
 
 ![F1438574-01-3179008049](https://github.com/user-attachments/assets/181500ab-4c93-447e-aba2-848e5e1ff5a7)
